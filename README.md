@@ -122,6 +122,7 @@ And the repository will be continuously updated to track the frontier of LLM Rea
 - [Sea AI Lab] [Dr. GRPO](https://github.com/sail-sg/understand-r1-zero)
 - [Berkeley AI Research] [TinyZero](https://github.com/Jiayi-Pan/TinyZero)
 - [Maitrix.org] [LLM Reasoners](https://github.com/maitrix-org/llm-reasoners)
+- [MCPStamp] [arxiv-preprints-research-mcp](https://github.com/theluckystrike/arxiv-preprints-research-mcp)
 
 ## Papers
 
